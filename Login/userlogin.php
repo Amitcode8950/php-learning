@@ -1,7 +1,7 @@
 <html><head><title>PHP-login-Page</title></head>
 <body>
     <center>
-        <form method=post action="">
+        <form method=post action="page1.php">
             <table border=1>
             <tr>
                 <th>Username</th>
